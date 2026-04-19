@@ -1,0 +1,90 @@
+import ProjectCard from "@/src/components/ui/ProjectCard"
+
+const PROJECTS = [
+  {
+    title: "Morgans News",
+    description:
+      "Platform berita online dengan fitur personalisasi, kategori, dan sistem komentar.",
+    imageSrc: "/images/thumbs/morgans-news.png",
+    imageAlt: "Morgans News",
+    techStack: [
+      "React",
+      "Next.js",
+      "Node.js",
+      "MongoDB",
+      "Express",
+      "Tailwind CSS",
+      "TypeScript",
+    ],
+    repoUrl: "https://github.com/RazorPG/fe-morgans-news",
+    demoUrl: "https://morgans-news.vercel.app/",
+  },
+  {
+    title: "Ngalor Ngidul Net",
+    description:
+      "Sistem pembelajaran online dengan dashboard mentor, kelas interaktif, dan progress tracking.",
+    imageSrc: "/images/thumbs/ngalor-ngidul-net.png",
+    imageAlt: "Ngalor Ngidul Net",
+    techStack: ["EJS", "Express", "Node.js", "MongoDB", "Bootstrap"],
+    repoUrl: "https://github.com/RazorPG/ngalor-ngidul-net",
+    demoUrl: "https://ngalor-ngidul-net.vercel.app/",
+  },
+  {
+    title: "Chat App",
+    description:
+      "Aplikasi chat realtime dengan room system, online presence, dan notifikasi pesan instan.",
+    imageSrc: "/images/thumbs/chat-app.png",
+    imageAlt: "Chat App",
+    techStack: ["Vue", "Nuxt.js", "Tailwind CSS", "MongoDB"],
+    repoUrl: "https://github.com/RazorPG/chat-app",
+    demoUrl: "https://chat-app-green-nine-80.vercel.app",
+  },
+  {
+    title: "Calculator App",
+    description:
+      "Aplikasi kalkulator dengan fitur dasar, history, dan mode gelap untuk pengalaman pengguna yang nyaman.",
+    imageSrc: "/images/thumbs/calculator-app.png",
+    imageAlt: "Calculator App",
+    techStack: ["Vue.js", "Tailwind CSS"],
+    repoUrl: "https://github.com/RazorPG/calculator-app",
+    demoUrl: "https://calculator-app-five-iota.vercel.app/",
+  },
+  {
+    title: "Todo List App",
+    description:
+      "Aplikasi daftar tugas dengan fitur penambahan, penghapusan, dan penandaian tugas selesai.",
+    imageSrc: "/images/thumbs/todo-list-app.png",
+    imageAlt: "Todo List App",
+    techStack: ["HTML", "CSS", "JavaScript", "Bootstrap"],
+    repoUrl: "https://github.com/RazorPG/todo-list-app",
+    demoUrl: "https://to-do-list-app-navy-seven.vercel.app/",
+  },
+]
+
+export default function Project() {
+  return (
+    <section
+      id="project"
+      className="flex flex-col justify-center items-center w-full"
+    >
+      <h2 className="text-4xl font-semibold text-[#d7ffe8] after:content-[''] after:block after:w-full after:h-1 after:bg-[#10B981] after:rounded-full after:mt-2">
+        Project
+      </h2>
+
+      <div className="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-10">
+        {PROJECTS.map((project, index) => (
+          <ProjectCard
+            key={index}
+            title={project.title}
+            description={project.description}
+            imageSrc={project.imageSrc}
+            imageAlt={project.imageAlt}
+            techStack={project.techStack}
+            repoUrl={project.repoUrl}
+            demoUrl={project.demoUrl}
+          />
+        ))}
+      </div>
+    </section>
+  )
+}
