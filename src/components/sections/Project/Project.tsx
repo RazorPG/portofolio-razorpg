@@ -4,7 +4,7 @@ const PROJECTS = [
   {
     title: "Morgans News",
     description:
-      "Platform berita online dengan fitur personalisasi, kategori, dan sistem komentar.",
+      "Platform berita online dengan fitur personalisasi, kategori, dan sistem komentar. Aplikasi ini juga memiliki fitur admin untuk membuat berita",
     imageSrc: "/images/thumbs/morgans-news.png",
     imageAlt: "Morgans News",
     techStack: [
@@ -22,7 +22,7 @@ const PROJECTS = [
   {
     title: "Ngalor Ngidul Net",
     description:
-      "Sistem pembelajaran online dengan dashboard mentor, kelas interaktif, dan progress tracking.",
+      "Aplikasi untuk mengisi waktu luang dengan melontarkan pikiran random dari postingan. Aplikasi seperti media sosial dengan fitur posting, komentar, dan like untuk berbagi pikiran random dengan pengguna lain.",
     imageSrc: "/images/thumbs/ngalor-ngidul-net.png",
     imageAlt: "Ngalor Ngidul Net",
     techStack: ["EJS", "Express", "Node.js", "MongoDB", "Bootstrap"],
@@ -67,7 +67,7 @@ export default function Project() {
       id="project"
       className="flex flex-col justify-center items-center w-full"
     >
-      <h2 className="text-4xl font-semibold text-[#d7ffe8] after:content-[''] after:block after:w-full after:h-1 after:bg-[#10B981] after:rounded-full after:mt-2">
+      <h2 className="text-3xl md:text-4xl font-semibold text-[#d7ffe8] after:content-[''] after:block after:w-full after:h-1 after:bg-[#10B981] after:rounded-full after:mt-2">
         Project
       </h2>
 

@@ -35,10 +35,10 @@ export default function ProjectCard({
 
       <div className="flex flex-1 flex-col justify-between gap-6 p-6">
         <div className="space-y-3">
-          <h3 className="text-4xl/none font-semibold text-[#17d89a]">
+          <h3 className="text-2xl md:text-3xl/none font-semibold text-[#17d89a]">
             {title}
           </h3>
-          <p className="text-lg leading-relaxed text-[#b4c1c9]">
+          <p className="text-lg md:text-xl leading-relaxed text-[#b4c1c9]">
             {description}
           </p>
         </div>
@@ -48,7 +48,7 @@ export default function ProjectCard({
             {techStack.map(tech => (
               <span
                 key={tech}
-                className="rounded-full border border-[#0e8f67]/80 px-3 py-1 text-sm font-medium text-[#1de7a6]"
+                className="rounded-full border border-[#0e8f67]/80 px-3 py-1 text-xs md:text-sm font-medium text-[#1de7a6]"
               >
                 {tech}
               </span>
@@ -60,7 +60,7 @@ export default function ProjectCard({
               href={repoUrl}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-xl border border-[#0e8f67] bg-[#080b0e] px-4 py-3 text-xl text-[#1de7a6] transition-colors hover:bg-[#0d1217]"
+              className="inline-flex items-center justify-center gap-2 rounded-xl border border-[#0e8f67] bg-[#080b0e] p-2 md:px-4 md:py-3 text-lg md:text-xl text-[#1de7a6] transition-colors hover:bg-[#0d1217]"
             >
               <FaGithub size={18} aria-hidden="true" />
               Repo
@@ -70,7 +70,7 @@ export default function ProjectCard({
               href={demoUrl}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#18c78f] px-4 py-3 text-xl font-medium text-[#03271d] transition-colors hover:bg-[#20dca0]"
+              className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#18c78f] p-2 md:px-4 md:py-3 text-lg md:text-xl font-medium text-[#03271d] transition-colors hover:bg-[#20dca0]"
             >
               <FiExternalLink size={18} aria-hidden="true" />
               Demo

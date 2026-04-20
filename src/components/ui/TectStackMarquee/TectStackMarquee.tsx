@@ -118,7 +118,7 @@ export default function TechStackMarquee({
 
   return (
     <div
-      className="tech-stack-marquee -translate-x-10 relative mt-2 w-screen overflow-hidden py-6"
+      className="tech-stack-marquee relative mt-2 w-screen overflow-hidden py-6"
       onMouseEnter={() => {
         isPausedRef.current = true
       }}
@@ -126,8 +126,8 @@ export default function TechStackMarquee({
         isPausedRef.current = false
       }}
     >
-      <div className="pointer-events-none absolute inset-y-0 left-0 z-20 w-[20vw] bg-linear-to-r from-[#0A0A0A] to-transparent" />
-      <div className="pointer-events-none absolute inset-y-0 right-0 z-20 w-[20vw] bg-linear-to-l from-[#0A0A0A] to-transparent" />
+      <div className="pointer-events-none absolute inset-y-0 left-0 z-20 w-[10vw] bg-linear-to-r from-[#0A0A0A] to-transparent" />
+      <div className="pointer-events-none absolute inset-y-0 right-0 z-20 w-[10vw] bg-linear-to-l from-[#0A0A0A] to-transparent" />
 
       <div
         ref={trackRef}
@@ -136,14 +136,14 @@ export default function TechStackMarquee({
         {TECH_STACK.map((stack, index) => (
           <div
             key={`stack-${stack.name}-${index}`}
-            className="flex min-w-42.5 items-center gap-3 rounded-xl border border-[#10B981]/35 bg-[#0f1b16] px-4 py-3 shadow-[0_0_14px_rgba(16,1 85,129,0.18)]"
+            className="flex min-w-30 md:min-w-42 items-center gap-3 rounded-xl border border-[#10B981]/35 bg-[#0f1b16] p-2 md:px-4 md:py-3 shadow-[0_0_14px_rgba(16,1 85,129,0.18)]"
           >
             <Image
               src={stack.icon}
               alt={stack.name}
               width={28}
               height={28}
-              className="h-14 w-14 object-contain"
+              className="h-10 w-10  md:h-14 md:w-14 object-contain"
             />
             <span className="text-sm font-semibold text-[#d7ffe8]">
               {stack.name}

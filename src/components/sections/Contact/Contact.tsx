@@ -98,7 +98,7 @@ export default function Contact() {
 
   return (
     <section id="contact" className="w-full">
-      <h2 className="mx-auto w-fit text-4xl font-semibold text-[#d7ffe8] after:mt-2 after:block after:h-1 after:w-full after:rounded-full after:bg-[#10B981] after:content-['']">
+      <h2 className="mx-auto w-fit text-3xl md:text-4xl font-semibold text-[#d7ffe8] after:mt-2 after:block after:h-1 after:w-full after:rounded-full after:bg-[#10B981] after:content-['']">
         Contact
       </h2>
 
@@ -107,7 +107,7 @@ export default function Contact() {
           <div className="space-y-2">
             <label
               htmlFor="name"
-              className="text-xl font-medium text-[#1de7a6]"
+              className="text-lg md:text-xl font-medium text-[#1de7a6]"
             >
               Nama
             </label>
@@ -126,7 +126,7 @@ export default function Contact() {
           <div className="space-y-2">
             <label
               htmlFor="email"
-              className="text-xl font-medium text-[#1de7a6]"
+              className="text-lg md:text-xl font-medium text-[#1de7a6]"
             >
               Email
             </label>
@@ -145,7 +145,7 @@ export default function Contact() {
           <div className="space-y-2">
             <label
               htmlFor="message"
-              className="text-xl font-medium text-[#1de7a6]"
+              className="text-lg md:text-xl font-medium text-[#1de7a6]"
             >
               Pesan
             </label>
@@ -157,13 +157,13 @@ export default function Contact() {
               value={formData.message}
               onChange={handleChange}
               required
-              className="w-full resize-none rounded-xl border border-[#0e8f67]/80 bg-[#181a1f] px-5 py-4 text-xl text-[#d7ffe8] outline-none transition-colors placeholder:text-[#8a98a3] focus:border-[#20dca0]"
+              className="w-full resize-none rounded-xl border border-[#0e8f67]/80 bg-[#181a1f] px-5 py-4 text-lg md:text-xl text-[#d7ffe8] outline-none transition-colors placeholder:text-[#8a98a3] focus:border-[#20dca0]"
             />
           </div>
 
           {submitMessage ? (
             <p
-              className={`rounded-xl border px-4 py-3 text-base ${
+              className={`rounded-xl border px-4 py-3 text-base md:text-lg ${
                 submitMessage.type === "success"
                   ? "border-emerald-500/50 bg-emerald-500/10 text-emerald-300"
                   : "border-red-500/50 bg-red-500/10 text-red-300"
@@ -176,7 +176,7 @@ export default function Contact() {
           <button
             type="submit"
             disabled={isSubmitting}
-            className="inline-flex w-full items-center justify-center gap-3 rounded-xl bg-[#18c78f] px-6 py-4 text-xl font-medium text-[#02241a] transition-colors hover:bg-[#20dca0] disabled:cursor-not-allowed disabled:opacity-60"
+            className="inline-flex w-full items-center justify-center gap-3 rounded-xl bg-[#18c78f] p-3 md:px-6 md:py-4 text-lg md:text-xl font-medium text-[#02241a] transition-colors hover:bg-[#20dca0] disabled:cursor-not-allowed disabled:opacity-60"
           >
             <FiSend className="text-xl" />
             {isSubmitting ? "Mengirim..." : "Kirim Pesan"}
@@ -184,7 +184,7 @@ export default function Contact() {
         </form>
 
         <div>
-          <h3 className="mb-5 text-xl font-semibold text-[#1de7a6]">
+          <h3 className="mb-5 text-lg md:text-xl font-semibold text-[#1de7a6]">
             Connect With Me
           </h3>
           <div className="space-y-4">
@@ -199,8 +199,8 @@ export default function Contact() {
                   rel="noreferrer"
                   className="flex items-center gap-5 rounded-xl border border-[#0e8f67]/80 bg-[#181a1f] px-5 py-2 transition-colors hover:border-[#1de7a6]"
                 >
-                  <span className="inline-flex h-14 w-14 items-center justify-center rounded-full bg-[#18c78f] text-[#03271d]">
-                    <Icon className="text-3xl" />
+                  <span className="inline-flex h-10 w-10 md:h-14 md:w-14 items-center justify-center rounded-full bg-[#18c78f] text-[#03271d]">
+                    <Icon className="text-xl md:text-3xl" />
                   </span>
 
                   <span className="flex flex-col">

@@ -40,7 +40,7 @@ function Home() {
     >
       <div className="w-full flex items-center justify-around py-16 px-3">
         <div className="flex flex-col items-start justify-start gap-6 flex-1">
-          <h2 className="text-4xl font-bold text-[#10B981]">
+          <h2 className="text-3xl md:text-4xl font-bold text-[#10B981]">
             Hi, I'm{" "}
             <span
               key={LIST_AS[currentListAsIndex]}
@@ -61,7 +61,7 @@ function Home() {
               </span>
             </span>
           </h2>
-          <p className="text-lg text-[#d7ffe8] max-w-md">
+          <p className="text-lg md:text-xl text-[#d7ffe8] max-w-md">
             I'm a passionate student and aspiring full stack developer with a
             strong foundation in web development. I enjoy creating dynamic and
             responsive web applications, and I'm always eager to learn new
@@ -81,7 +81,7 @@ function Home() {
         </div>
       </div>
 
-      <h2 className="text-4xl font-semibold text-[#d7ffe8] after:content-[''] after:block after:w-full after:h-1 after:bg-[#10B981] after:rounded-full after:mt-2">
+      <h2 className="text-3xl md:text-4xl font-semibold text-[#d7ffe8] after:content-[''] after:block after:w-full after:h-1 after:bg-[#10B981] after:rounded-full after:mt-2">
         Tech Stack
       </h2>
       <TechStackMarquee direction="left-to-right" />
