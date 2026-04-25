@@ -59,6 +59,16 @@ const PROJECTS = [
     repoUrl: "https://github.com/RazorPG/todo-list-app",
     demoUrl: "https://to-do-list-app-navy-seven.vercel.app/",
   },
+  {
+    title: "Calculator Love App",
+    description:
+      "Aplikasi kalkulator cinta untuk menghitung kecocokan antara dua nama berdasarkan algoritma pengacakan sederhana",
+    imageSrc: "/images/thumbs/calculator-love-app.png",
+    imageAlt: "Calculator Love App",
+    techStack: ["HTML", "CSS", "JavaScript"],
+    repoUrl: "#",
+    demoUrl: "https://calculator-love-one.vercel.app/",
+  },
 ]
 
 export default function Project() {
