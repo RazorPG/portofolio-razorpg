@@ -11,6 +11,32 @@ body {
   overflow-x: hidden;
 }
 
+@keyframes tech-stack-left {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes tech-stack-right {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.animate-tech-stack-left {
+  animation: tech-stack-left 30s linear infinite;
+}
+
+.animate-tech-stack-right {
+  animation: tech-stack-right 30s linear infinite;
+}
+
 @keyframes content-enter {
   from {
     opacity: 0;

@@ -2,6 +2,16 @@ import ProjectCard from "@/src/components/ui/ProjectCard"
 
 const PROJECTS = [
   {
+    title: "Sketchly",
+    description:
+      "aplikasi whiteboard berbasis web untuk membuat, mengelola, dan menggambar di workspace digital. Aplikasi ini dibangun dengan Next.js, Clerk untuk autentikasi, Prisma untuk akses database PostgreSQL, dan canvas SVG untuk menggambar bebas di dalam workspace.",
+    imageSrc: "/images/thumbs/sketchly.png",
+    imageAlt: "Sketchly",
+    techStack: ["Next.js", "Clerk", "Prisma", "PostgreSQL", "Tailwind CSS"],
+    repoUrl: "https://github.com/RazorPG/sketchly",
+    demoUrl: "https://sketchly-liart.vercel.app/",
+  },
+  {
     title: "Morgans News",
     description:
       "Platform berita online dengan fitur personalisasi, kategori, dan sistem komentar. Aplikasi ini juga memiliki fitur admin untuk membuat berita",
