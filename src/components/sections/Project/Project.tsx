@@ -2,6 +2,16 @@ import ProjectCard from "@/src/components/ui/ProjectCard"
 
 const PROJECTS = [
   {
+    title: "Kicau Mania Speed",
+    description:
+      "sebuah permainan interaktif berbasis web yang memanfaatkan teknologi pendeteksi gerakan tangan (Hand Tracking) menggunakan webcam. Dalam game ini, pemain ditantang untuk melakukan gerakan mengayunkan tangan secepat mungkin untuk mendapatkan skor tertinggi!",
+    imageSrc: "/images/thumbs/kicau-mania-speed.png",
+    imageAlt: "Kicau Mania Speed",
+    techStack: ["Next.js", "Tailwind CSS", "MongoDB", "Clerk"],
+    repoUrl: "https://github.com/RazorPG/kicau-mania-speed",
+    demoUrl: "https://kicau-mania-speed.vercel.app/",
+  },
+  {
     title: "Sketchly",
     description:
       "aplikasi whiteboard berbasis web untuk membuat, mengelola, dan menggambar di workspace digital. Aplikasi ini dibangun dengan Next.js, Clerk untuk autentikasi, Prisma untuk akses database PostgreSQL, dan canvas SVG untuk menggambar bebas di dalam workspace.",
